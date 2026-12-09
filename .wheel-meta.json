@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1163,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-156",
+  "project": "kitchen-renovations-north-brisbane-materials-compared-50a1f0657",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-014",
+  "node_role": "buffer",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane materials compared",
+  "intended_url": "https://sitesau.github.io/kitchenrenovationnorthbrisbane-156/",
+  "tier": "T2",
+  "writeback_nonce": "17a1b8246ac0f65a",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
